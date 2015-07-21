@@ -1,4 +1,4 @@
 **Intro**
 * [[Home]]
-* [[test page]]
+* [[Test page]]
 * [[Hello world]]
