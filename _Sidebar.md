@@ -1,2 +1,3 @@
 **Intro**
+* [[Home]]
 * [[Test page]]
